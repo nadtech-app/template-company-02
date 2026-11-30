@@ -1,0 +1,273 @@
+{
+  "name": "Asia Ingredients Group",
+  "logo": "/images/logo_aig.webp",
+  "navigation": [
+    {
+      "label": "Giải Pháp",
+      "href": "/giai-phap/"
+    },
+    {
+      "label": "Nguyên Liệu Khoa Học Đời Sống",
+      "href": "/khoa-hoc-doi-song/"
+    },
+    {
+      "label": "Thực phẩm & Dinh dưỡng",
+      "href": "/thuc-pham-va-dinh-duong/"
+    },
+    {
+      "label": "Dinh dưỡng và Chức năng",
+      "href": "/dinh-duong-va-chuc-nang/"
+    },
+    {
+      "label": "Ngành đồ uống",
+      "href": "/nganh-do-uong/"
+    },
+    {
+      "label": "Sữa",
+      "href": "/sua/"
+    },
+    {
+      "label": "Bánh ngọt",
+      "href": "/banh-ngot/"
+    },
+    {
+      "label": "Kẹo mứt",
+      "href": "/keo-mut/"
+    },
+    {
+      "label": "Thực phẩm tiện lợi",
+      "href": "/thuc-pham-tien-loi/"
+    },
+    {
+      "label": "Thịt và Thủy hải sản",
+      "href": "/thit-va-thuy-hai-san/"
+    },
+    {
+      "label": "Dược phẩm & Thực phẩm chức năng",
+      "href": "/duoc-pham-va-thuc-pham-chuc-nang/"
+    },
+    {
+      "label": "Thuốc / Dược phẩm",
+      "href": "/thuoc-duoc-pham/"
+    },
+    {
+      "label": "Giải pháp Dược phẩm & Thực phẩm chức năng",
+      "href": "/giai-phap-duoc-pham-va-thuc-pham-chuc-nang/"
+    },
+    {
+      "label": "Thực phẩm dinh dưỡng",
+      "href": "/thuc-pham-dinh-duong/"
+    },
+    {
+      "label": "Chăm sóc cá nhân & gia đình",
+      "href": "/cham-soc-ca-nhan-va-gia-dinh/"
+    },
+    {
+      "label": "Mỹ phẩm",
+      "href": "/my-pham/"
+    },
+    {
+      "label": "Dinh dưỡng Nông nghiệp & Chăn nuôi",
+      "href": "/dinh-duong-nong-nghiep-chan-nuoi/"
+    },
+    {
+      "label": "Nuôi trồng thủy sản",
+      "href": "/nuoi-trong-thuy-san/"
+    },
+    {
+      "label": "Thức ăn thú cưng & Chăn nuôi",
+      "href": "/thuc-an-thu-cung-chan-nuoi/"
+    },
+    {
+      "label": "Thú y",
+      "href": "/thu-y/"
+    },
+    {
+      "label": "Nguyên Liệu Và Sản Phẩm Thành Phẩm",
+      "href": "/san-pham-san-xuat/"
+    },
+    {
+      "label": "Giải pháp từ thiên nhiên",
+      "href": "/giai-phap-tu-thien-nhien/"
+    },
+    {
+      "label": "Trái cây nhiệt đới & Nước ép",
+      "href": "/trai-cay-nhiet-doi-nuoc-ep/"
+    },
+    {
+      "label": "Lô hội (Nha đam)",
+      "href": "/lo-hoi-nha-dam/"
+    },
+    {
+      "label": "Tinh dầu thiên nhiên",
+      "href": "/tinh-dau-thien-nhien/"
+    },
+    {
+      "label": "Sản phẩm dừa",
+      "href": "/san-pham-dua/"
+    },
+    {
+      "label": "Dinh dưỡng",
+      "href": "/dinh-duong/"
+    },
+    {
+      "label": "Omega Power, Bột MCT, Ngũ cốc cho bé",
+      "href": "/omega-power-bot-mct-ngu-coc-cho-be/"
+    },
+    {
+      "label": "Thực phẩm & Đồ uống (F&B)",
+      "href": "/thuc-pham-do-uong-f-b/"
+    },
+    {
+      "label": "Kem không sữa",
+      "href": "/kem-khong-sua/"
+    },
+    {
+      "label": "Si rô Glucose",
+      "href": "/si-ro-glucose/"
+    },
+    {
+      "label": "Chất ổn định",
+      "href": "/chat-on-dinh/"
+    },
+    {
+      "label": "Vảy ngũ cốc (Cereal Flake)",
+      "href": "/vay-ngu-coc-cereal-flake/"
+    },
+    {
+      "label": "Tinh bột sắn",
+      "href": "/tinh-bot-san/"
+    },
+    {
+      "label": "Kho lạnh",
+      "href": "/kho-lanh/"
+    },
+    {
+      "label": "Dịch vụ Logistics",
+      "href": "/dich-vu-logistics/"
+    },
+    {
+      "label": "Ứng dụng và Đổi mới",
+      "href": "/ung-dung-va-doi-moi/"
+    },
+    {
+      "label": "Ứng dụng đa ngành",
+      "href": "/ung-dung-da-nganh/"
+    },
+    {
+      "label": "Ngành sữa & Đồ uống",
+      "href": "/nganh-sua-do-uong/"
+    },
+    {
+      "label": "Bánh Ngọt & Kẹo",
+      "href": "/banh-ngot-keo/"
+    },
+    {
+      "label": "Sản phẩm thịt & Thủy hải sản",
+      "href": "/san-pham-thit-thuy-hai-san/"
+    },
+    {
+      "label": "Máy sấy phun thí điểm",
+      "href": "/may-say-phun-thi-diem/"
+    },
+    {
+      "label": "Giới thiệu về Công nghệ UHT",
+      "href": "/gioi-thieu-ve-cong-nghe-uht/"
+    },
+    {
+      "label": "Giới thiệu về cơ sở pha trộn",
+      "href": "/gioi-thieu-ve-co-so-pha-tron/"
+    },
+    {
+      "label": "Về Chúng Tôi",
+      "href": "/ve-chung-toi/"
+    },
+    {
+      "label": "Liên hệ",
+      "href": "/lien-he/"
+    },
+    {
+      "label": "Tin Tức",
+      "href": "/tin-tuc/"
+    },
+    {
+      "label": "Tin Tức Và Sự Kiện",
+      "href": "/tin-tuc-su-kien/"
+    },
+    {
+      "label": "Nghiên Cứu Và Phát Triển",
+      "href": "/tin-tuc-su-kien/nghien-cuu-va-phat-trien/"
+    },
+    {
+      "label": "Tin tuyển dụng",
+      "href": "/tin-tuyen-dung/"
+    },
+    {
+      "label": "Quan hệ nhà đầu tư",
+      "href": "/quan-he-nha-dau-tu/"
+    },
+    {
+      "label": "Công bố thông tin",
+      "href": "/quan-he-nha-dau-tu/#tab7"
+    },
+    {
+      "label": "Tài liệu thuyết trình",
+      "href": "/quan-he-nha-dau-tu/#tab2"
+    },
+    {
+      "label": "Đại hội đồng cổ đông",
+      "href": "/quan-he-nha-dau-tu/#tab3"
+    },
+    {
+      "label": "Quản trị doanh nghiệp",
+      "href": "/quan-he-nha-dau-tu/#tab4"
+    },
+    {
+      "label": "Báo cáo tài chính",
+      "href": "/quan-he-nha-dau-tu/#tab5"
+    },
+    {
+      "label": "Báo cáo thường niên",
+      "href": "/quan-he-nha-dau-tu/#tab6"
+    },
+    {
+      "label": "Liên hệ",
+      "href": "/quan-he-nha-dau-tu/#tab8"
+    },
+    {
+      "label": "VI",
+      "href": "/acidulants/"
+    },
+    {
+      "label": "AIG nỗ lực nâng cao vị thế ngành nguyên liệu thực phẩm Việt Nam trên toàn cầu",
+      "href": "/?s=AIG nỗ lực nâng cao vị thế ngành nguyên liệu thực phẩm Việt Nam trên toàn cầu"
+    },
+    {
+      "label": "APIS và ACP đồng hành với những nhà khởi nghiệp trẻ ngành F&B",
+      "href": "/?s=APIS và ACP đồng hành với những nhà khởi nghiệp trẻ ngành F&B"
+    },
+    {
+      "label": "AIG và ACC tiếp tục đồng hành cùng các tài năng trẻ ngành thực phẩm Việt Nam tại cuộc thi FID 2025",
+      "href": "/?s=AIG và ACC tiếp tục đồng hành cùng các tài năng trẻ ngành thực phẩm Việt Nam tại cuộc thi FID 2025"
+    },
+    {
+      "label": "AIG đẩy mạnh chinh phục thị trường Hàn Quốc",
+      "href": "/?s=AIG đẩy mạnh chinh phục thị trường Hàn Quốc"
+    },
+    {
+      "label": "AIG cam kết chiến lược tăng trưởng bền vững",
+      "href": "/?s=AIG cam kết chiến lược tăng trưởng bền vững"
+    }
+  ],
+  "contacts": [
+    {
+      "label": "0859 571 638",
+      "href": "tel:0859571638"
+    },
+    {
+      "label": "nad.duyna@gmail.com",
+      "href": "mailto:nad.duyna@gmail.com"
+    }
+  ],
+  "footerText": "Tập đoàn Nguyên liệu Á Châu AIG"
+}
