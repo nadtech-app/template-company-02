@@ -1,107 +1,594 @@
 [
-  "acidulants",
-  "banh-ngot-keo",
-  "banh-ngot",
-  "buffer-salts",
-  "cham-soc-ca-nhan-va-gia-dinh",
-  "chat-on-dinh",
-  "cocoa-chocolate",
-  "cocoa-chocolate/page/1",
-  "cocoa-chocolate/page/2",
-  "coffee-extracts",
-  "colorants",
-  "colorants/page/1",
-  "colorants/page/2",
-  "dairy-alternatives",
-  "dairy-alternatives/page/1",
-  "dairy-alternatives/page/2",
-  "dairy-derivatives",
-  "dairy-products",
-  "dairy-products/page/1",
-  "dairy-products/page/2",
-  "dich-vu-logistics",
-  "dietary-fiber",
-  "dinh-duong-nong-nghiep-chan-nuoi",
-  "dinh-duong-va-chuc-nang",
-  "dinh-duong",
-  "duoc-pham-va-thuc-pham-chuc-nang",
-  "emulsifiers",
-  "emulsifiers/page/2",
-  "extracts",
-  "fats-oils-shortenings",
-  "fats-oils-shortenings/page/2",
-  "flavors-flavor-enhancers",
-  "flavours",
-  "flavours/page/2",
-  "fruit-juice-juice-concentrates",
-  "giai-phap-duoc-pham-va-thuc-pham-chuc-nang",
-  "giai-phap-tu-thien-nhien",
-  "giai-phap",
-  "gioi-thieu-ve-co-so-pha-tron",
-  "gioi-thieu-ve-cong-nghe-uht",
-  "kem-khong-sua",
-  "keo-mut",
-  "kho-lanh",
-  "khoa-hoc-doi-song",
-  "lien-he",
-  "lo-hoi-nha-dam",
-  "may-say-phun-thi-diem",
-  "milk-alternatives-plant-based-ingredients",
-  "my-pham",
-  "nganh-do-uong",
-  "nganh-sua-do-uong",
-  "nuoi-trong-thuy-san",
-  "omega-power-bot-mct-ngu-coc-cho-be",
-  "organic-coconut-water-14",
-  "organic-coconut-water-15",
-  "organic-coconut-water-16",
-  "organic-coconut-water-17",
-  "organic-coconut-water-18",
-  "organic-coconut-water-20",
-  "others",
-  "others/page/2",
-  "proteins-dairy-plant-based",
-  "proteins",
-  "proteins/page/2",
-  "quan-he-nha-dau-tu",
-  "san-pham-dua",
-  "san-pham-san-xuat",
-  "san-pham-thit-thuy-hai-san",
-  "si-ro-glucose",
-  "stabilizers-thickeners",
-  "stabilizers-thickeners/page/2",
-  "sua",
-  "thit-va-thuy-hai-san",
-  "thu-y",
-  "thuc-an-thu-cung-chan-nuoi",
-  "thuc-pham-dinh-duong",
-  "thuc-pham-do-uong-f-b",
-  "thuc-pham-tien-loi",
-  "thuc-pham-va-dinh-duong",
-  "thuoc-duoc-pham",
-  "tin-tuc-su-kien",
-  "tin-tuc-su-kien/aig-duoc-vinh-danh-top-10-thuong-hieu-tin-nhiem-hang-dau-viet-nam",
-  "tin-tuc-su-kien/aig-kien-toan-hoi-dong-quan-tri-tang-cuong-nang-luc-quan-tri-quoc-te",
-  "tin-tuc-su-kien/aig-tang-truong-ben-vung-khang-dinh-vi-the-tren-thi-truong-toan-cau",
-  "tin-tuc-su-kien/aig-tham-du-hotelex-shenzhen-2026-day-manh-nguyen-lieu-viet-tai-thi-truong-trung-quoc",
-  "tin-tuc-su-kien/aig-tiep-tuc-phat-trien-he-sinh-thai-ben-vung-tu-vung-nguyen-lieu-den-cong-dong",
-  "tin-tuc-su-kien/nghien-cuu-va-phat-trien",
-  "tin-tuc",
-  "tin-tuyen-dung",
-  "tinh-bot-san",
-  "tinh-dau-thien-nhien",
-  "trai-cay-nhiet-doi-nuoc-ep",
-  "uht-coconut-milk-and-cream-vico-rich",
-  "uht-coconut-water-vico-fresh-acp",
-  "ung-dung-da-nganh",
-  "ung-dung-va-doi-moi",
-  "vay-ngu-coc-cereal-flake",
-  "ve-chung-toi",
-  "vico-fresh-chocolate-coconut-milk-drink",
-  "vico-fresh-coconut-water-1l-pandan-flavor",
-  "vico-fresh-coconut-water-calamansi-flavor",
-  "vico-fresh-coconut-water-lotus-seed-flavor",
-  "vico-fresh-coconut-water-xiem-flavor",
-  "vico-fresh-pure-coconut-milk-drink",
-  "vitamins-minerals"
+ {
+  "route": "/acidifiers/",
+  "slug": "acidifiers"
+ },
+ {
+  "route": "/acidifiers/page/1/",
+  "slug": "acidifiers__page__1"
+ },
+ {
+  "route": "/acidifiers/page/2/",
+  "slug": "acidifiers__page__2"
+ },
+ {
+  "route": "/acidulants/",
+  "slug": "acidulants"
+ },
+ {
+  "route": "/antioxidants/",
+  "slug": "antioxidants"
+ },
+ {
+  "route": "/banh-ngot-keo/",
+  "slug": "banh-ngot-keo"
+ },
+ {
+  "route": "/banh-ngot/",
+  "slug": "banh-ngot"
+ },
+ {
+  "route": "/birds-nest-drinks/",
+  "slug": "birds-nest-drinks"
+ },
+ {
+  "route": "/black-coffee/",
+  "slug": "black-coffee"
+ },
+ {
+  "route": "/buffer-salts/",
+  "slug": "buffer-salts"
+ },
+ {
+  "route": "/carbonated-water-sparkling-drinks/",
+  "slug": "carbonated-water-sparkling-drinks"
+ },
+ {
+  "route": "/cereal-blends/",
+  "slug": "cereal-blends"
+ },
+ {
+  "route": "/cham-soc-ca-nhan-va-gia-dinh/",
+  "slug": "cham-soc-ca-nhan-va-gia-dinh"
+ },
+ {
+  "route": "/chat-on-dinh/",
+  "slug": "chat-on-dinh"
+ },
+ {
+  "route": "/cocoa-chocolate/",
+  "slug": "cocoa-chocolate"
+ },
+ {
+  "route": "/cocoa-chocolate/page/1/",
+  "slug": "cocoa-chocolate__page__1"
+ },
+ {
+  "route": "/cocoa-chocolate/page/2/",
+  "slug": "cocoa-chocolate__page__2"
+ },
+ {
+  "route": "/coconut-milk-barista/",
+  "slug": "coconut-milk-barista"
+ },
+ {
+  "route": "/coconut-milk-powder-acp/",
+  "slug": "coconut-milk-powder-acp"
+ },
+ {
+  "route": "/coconut-oil-acp/",
+  "slug": "coconut-oil-acp"
+ },
+ {
+  "route": "/coffee-extracts/",
+  "slug": "coffee-extracts"
+ },
+ {
+  "route": "/colorants/",
+  "slug": "colorants"
+ },
+ {
+  "route": "/colorants/page/1/",
+  "slug": "colorants__page__1"
+ },
+ {
+  "route": "/colorants/page/2/",
+  "slug": "colorants__page__2"
+ },
+ {
+  "route": "/dairy-alternatives/",
+  "slug": "dairy-alternatives"
+ },
+ {
+  "route": "/dairy-alternatives/page/1/",
+  "slug": "dairy-alternatives__page__1"
+ },
+ {
+  "route": "/dairy-alternatives/page/2/",
+  "slug": "dairy-alternatives__page__2"
+ },
+ {
+  "route": "/dairy-derivatives/",
+  "slug": "dairy-derivatives"
+ },
+ {
+  "route": "/dairy-products/",
+  "slug": "dairy-products"
+ },
+ {
+  "route": "/dairy-products/page/1/",
+  "slug": "dairy-products__page__1"
+ },
+ {
+  "route": "/dairy-products/page/2/",
+  "slug": "dairy-products__page__2"
+ },
+ {
+  "route": "/danh-sach-san-pham-dua/",
+  "slug": "danh-sach-san-pham-dua"
+ },
+ {
+  "route": "/danh-sach-san-pham-dua/coconut-milk-powder/",
+  "slug": "danh-sach-san-pham-dua__coconut-milk-powder"
+ },
+ {
+  "route": "/danh-sach-san-pham-dua/coconut-oil/",
+  "slug": "danh-sach-san-pham-dua__coconut-oil"
+ },
+ {
+  "route": "/danh-sach-san-pham-dua/other-products/",
+  "slug": "danh-sach-san-pham-dua__other-products"
+ },
+ {
+  "route": "/danh-sach-san-pham-dua/page/1/",
+  "slug": "danh-sach-san-pham-dua__page__1"
+ },
+ {
+  "route": "/danh-sach-san-pham-dua/page/2/",
+  "slug": "danh-sach-san-pham-dua__page__2"
+ },
+ {
+  "route": "/danh-sach-san-pham-dua/uht-coconut-milk-and-cream-vico-rich/",
+  "slug": "danh-sach-san-pham-dua__uht-coconut-milk-and-cream-vico-rich"
+ },
+ {
+  "route": "/danh-sach-san-pham-dua/uht-coconut-water/",
+  "slug": "danh-sach-san-pham-dua__uht-coconut-water"
+ },
+ {
+  "route": "/desiccated-coconut-acp/",
+  "slug": "desiccated-coconut-acp"
+ },
+ {
+  "route": "/desiccated-coconut/",
+  "slug": "desiccated-coconut"
+ },
+ {
+  "route": "/dich-vu-logistics/",
+  "slug": "dich-vu-logistics"
+ },
+ {
+  "route": "/dietary-fiber/",
+  "slug": "dietary-fiber"
+ },
+ {
+  "route": "/dinh-duong-nong-nghiep-chan-nuoi/",
+  "slug": "dinh-duong-nong-nghiep-chan-nuoi"
+ },
+ {
+  "route": "/dinh-duong-va-chuc-nang/",
+  "slug": "dinh-duong-va-chuc-nang"
+ },
+ {
+  "route": "/dinh-duong/",
+  "slug": "dinh-duong"
+ },
+ {
+  "route": "/duoc-pham-va-thuc-pham-chuc-nang/",
+  "slug": "duoc-pham-va-thuc-pham-chuc-nang"
+ },
+ {
+  "route": "/emulsifiers/",
+  "slug": "emulsifiers"
+ },
+ {
+  "route": "/emulsifiers/page/2/",
+  "slug": "emulsifiers__page__2"
+ },
+ {
+  "route": "/enzymes/",
+  "slug": "enzymes"
+ },
+ {
+  "route": "/enzymes/page/2/",
+  "slug": "enzymes__page__2"
+ },
+ {
+  "route": "/excipients/",
+  "slug": "excipients"
+ },
+ {
+  "route": "/excipients/page/2/",
+  "slug": "excipients__page__2"
+ },
+ {
+  "route": "/extracts-distillation-refine-asi-essential-oils-natural-aromatics/",
+  "slug": "extracts-distillation-refine-asi-essential-oils-natural-aromatics"
+ },
+ {
+  "route": "/extracts-distillation-refine-asi-essential-oils-natural-aromatics/page/2/",
+  "slug": "extracts-distillation-refine-asi-essential-oils-natural-aromatics__page__2"
+ },
+ {
+  "route": "/extracts/",
+  "slug": "extracts"
+ },
+ {
+  "route": "/fats-oils-shortenings/",
+  "slug": "fats-oils-shortenings"
+ },
+ {
+  "route": "/fats-oils-shortenings/page/2/",
+  "slug": "fats-oils-shortenings__page__2"
+ },
+ {
+  "route": "/fats-oils/",
+  "slug": "fats-oils"
+ },
+ {
+  "route": "/fibers/",
+  "slug": "fibers"
+ },
+ {
+  "route": "/flavors-flavor-enhancers/",
+  "slug": "flavors-flavor-enhancers"
+ },
+ {
+  "route": "/flavours/",
+  "slug": "flavours"
+ },
+ {
+  "route": "/flavours/page/2/",
+  "slug": "flavours__page__2"
+ },
+ {
+  "route": "/flours-corn-oat-rice-soy/",
+  "slug": "flours-corn-oat-rice-soy"
+ },
+ {
+  "route": "/food-protection-anti-microbials-anti-oxidant/",
+  "slug": "food-protection-anti-microbials-anti-oxidant"
+ },
+ {
+  "route": "/fruit-juice-juice-concentrates/",
+  "slug": "fruit-juice-juice-concentrates"
+ },
+ {
+  "route": "/giai-phap-duoc-pham-va-thuc-pham-chuc-nang/",
+  "slug": "giai-phap-duoc-pham-va-thuc-pham-chuc-nang"
+ },
+ {
+  "route": "/giai-phap-tu-thien-nhien/",
+  "slug": "giai-phap-tu-thien-nhien"
+ },
+ {
+  "route": "/giai-phap/",
+  "slug": "giai-phap"
+ },
+ {
+  "route": "/gioi-thieu-ve-co-so-pha-tron/",
+  "slug": "gioi-thieu-ve-co-so-pha-tron"
+ },
+ {
+  "route": "/gioi-thieu-ve-cong-nghe-uht/",
+  "slug": "gioi-thieu-ve-cong-nghe-uht"
+ },
+ {
+  "route": "/herbs-spices/",
+  "slug": "herbs-spices"
+ },
+ {
+  "route": "/ho-so-nang-luc/",
+  "slug": "ho-so-nang-luc"
+ },
+ {
+  "route": "/",
+  "slug": "index"
+ },
+ {
+  "route": "/kem-khong-sua/",
+  "slug": "kem-khong-sua"
+ },
+ {
+  "route": "/keo-mut/",
+  "slug": "keo-mut"
+ },
+ {
+  "route": "/kho-lanh/",
+  "slug": "kho-lanh"
+ },
+ {
+  "route": "/khoa-hoc-doi-song/",
+  "slug": "khoa-hoc-doi-song"
+ },
+ {
+  "route": "/lien-he/",
+  "slug": "lien-he"
+ },
+ {
+  "route": "/lo-hoi-nha-dam/",
+  "slug": "lo-hoi-nha-dam"
+ },
+ {
+  "route": "/may-say-phun-thi-diem/",
+  "slug": "may-say-phun-thi-diem"
+ },
+ {
+  "route": "/milk-alternatives-plant-based-ingredients/",
+  "slug": "milk-alternatives-plant-based-ingredients"
+ },
+ {
+  "route": "/my-account/lost-password/",
+  "slug": "my-account__lost-password"
+ },
+ {
+  "route": "/my-pham/",
+  "slug": "my-pham"
+ },
+ {
+  "route": "/nganh-do-uong/",
+  "slug": "nganh-do-uong"
+ },
+ {
+  "route": "/nganh-sua-do-uong/",
+  "slug": "nganh-sua-do-uong"
+ },
+ {
+  "route": "/nuoi-trong-thuy-san/",
+  "slug": "nuoi-trong-thuy-san"
+ },
+ {
+  "route": "/nutrition-fortification/",
+  "slug": "nutrition-fortification"
+ },
+ {
+  "route": "/nutrition-fortification/page/2/",
+  "slug": "nutrition-fortification__page__2"
+ },
+ {
+  "route": "/omega-power-bot-mct-ngu-coc-cho-be/",
+  "slug": "omega-power-bot-mct-ngu-coc-cho-be"
+ },
+ {
+  "route": "/other-fruits-vegetables-and-grains/",
+  "slug": "other-fruits-vegetables-and-grains"
+ },
+ {
+  "route": "/other-fruits-vegetables-and-grains/page/2/",
+  "slug": "other-fruits-vegetables-and-grains__page__2"
+ },
+ {
+  "route": "/others/",
+  "slug": "others"
+ },
+ {
+  "route": "/others/page/2/",
+  "slug": "others__page__2"
+ },
+ {
+  "route": "/phosphates/",
+  "slug": "phosphates"
+ },
+ {
+  "route": "/phosphates/page/2/",
+  "slug": "phosphates__page__2"
+ },
+ {
+  "route": "/preservatives/",
+  "slug": "preservatives"
+ },
+ {
+  "route": "/preservatives/page/2/",
+  "slug": "preservatives__page__2"
+ },
+ {
+  "route": "/probiotics-prebiotics-fiber/",
+  "slug": "probiotics-prebiotics-fiber"
+ },
+ {
+  "route": "/probiotics-prebiotics-fiber/page/2/",
+  "slug": "probiotics-prebiotics-fiber__page__2"
+ },
+ {
+  "route": "/product-category/",
+  "slug": "product-category"
+ },
+ {
+  "route": "/proteins-dairy-plant-based/",
+  "slug": "proteins-dairy-plant-based"
+ },
+ {
+  "route": "/proteins/",
+  "slug": "proteins"
+ },
+ {
+  "route": "/proteins/page/2/",
+  "slug": "proteins__page__2"
+ },
+ {
+  "route": "/quan-he-nha-dau-tu/",
+  "slug": "quan-he-nha-dau-tu"
+ },
+ {
+  "route": "/san-pham-dua/",
+  "slug": "san-pham-dua"
+ },
+ {
+  "route": "/san-pham-san-xuat/",
+  "slug": "san-pham-san-xuat"
+ },
+ {
+  "route": "/san-pham-thit-thuy-hai-san/",
+  "slug": "san-pham-thit-thuy-hai-san"
+ },
+ {
+  "route": "/si-ro-glucose/",
+  "slug": "si-ro-glucose"
+ },
+ {
+  "route": "/stabilizers-thickeners/",
+  "slug": "stabilizers-thickeners"
+ },
+ {
+  "route": "/stabilizers-thickeners/page/2/",
+  "slug": "stabilizers-thickeners__page__2"
+ },
+ {
+  "route": "/starches-starch-derivatives/",
+  "slug": "starches-starch-derivatives"
+ },
+ {
+  "route": "/starches-starch-derivatives/page/2/",
+  "slug": "starches-starch-derivatives__page__2"
+ },
+ {
+  "route": "/sua/",
+  "slug": "sua"
+ },
+ {
+  "route": "/sugars-sweeteners/",
+  "slug": "sugars-sweeteners"
+ },
+ {
+  "route": "/sweeteners/",
+  "slug": "sweeteners"
+ },
+ {
+  "route": "/sweeteners/page/2/",
+  "slug": "sweeteners__page__2"
+ },
+ {
+  "route": "/taste-enhancers/",
+  "slug": "taste-enhancers"
+ },
+ {
+  "route": "/taste-enhancers/page/2/",
+  "slug": "taste-enhancers__page__2"
+ },
+ {
+  "route": "/thit-va-thuy-hai-san/",
+  "slug": "thit-va-thuy-hai-san"
+ },
+ {
+  "route": "/thu-y/",
+  "slug": "thu-y"
+ },
+ {
+  "route": "/thuc-an-thu-cung-chan-nuoi/",
+  "slug": "thuc-an-thu-cung-chan-nuoi"
+ },
+ {
+  "route": "/thuc-pham-dinh-duong/",
+  "slug": "thuc-pham-dinh-duong"
+ },
+ {
+  "route": "/thuc-pham-do-uong-f-b/",
+  "slug": "thuc-pham-do-uong-f-b"
+ },
+ {
+  "route": "/thuc-pham-tien-loi/",
+  "slug": "thuc-pham-tien-loi"
+ },
+ {
+  "route": "/thuc-pham-va-dinh-duong/",
+  "slug": "thuc-pham-va-dinh-duong"
+ },
+ {
+  "route": "/thuoc-duoc-pham/",
+  "slug": "thuoc-duoc-pham"
+ },
+ {
+  "route": "/tin-tuc-su-kien/",
+  "slug": "tin-tuc-su-kien"
+ },
+ {
+  "route": "/tin-tuc-su-kien/aig-duoc-vinh-danh-top-10-thuong-hieu-tin-nhiem-hang-dau-viet-nam/",
+  "slug": "tin-tuc-su-kien__aig-duoc-vinh-danh-top-10-thuong-hieu-tin-nhiem-hang-dau-viet-nam"
+ },
+ {
+  "route": "/tin-tuc-su-kien/aig-kien-toan-hoi-dong-quan-tri-tang-cuong-nang-luc-quan-tri-quoc-te/",
+  "slug": "tin-tuc-su-kien__aig-kien-toan-hoi-dong-quan-tri-tang-cuong-nang-luc-quan-tri-quoc-te"
+ },
+ {
+  "route": "/tin-tuc-su-kien/aig-tang-truong-ben-vung-khang-dinh-vi-the-tren-thi-truong-toan-cau/",
+  "slug": "tin-tuc-su-kien__aig-tang-truong-ben-vung-khang-dinh-vi-the-tren-thi-truong-toan-cau"
+ },
+ {
+  "route": "/tin-tuc-su-kien/aig-tham-du-hotelex-shenzhen-2026-day-manh-nguyen-lieu-viet-tai-thi-truong-trung-quoc/",
+  "slug": "tin-tuc-su-kien__aig-tham-du-hotelex-shenzhen-2026-day-manh-nguyen-lieu-viet-tai-thi-truong-trung-quoc"
+ },
+ {
+  "route": "/tin-tuc-su-kien/aig-tiep-tuc-phat-trien-he-sinh-thai-ben-vung-tu-vung-nguyen-lieu-den-cong-dong/",
+  "slug": "tin-tuc-su-kien__aig-tiep-tuc-phat-trien-he-sinh-thai-ben-vung-tu-vung-nguyen-lieu-den-cong-dong"
+ },
+ {
+  "route": "/tin-tuc-su-kien/nghien-cuu-va-phat-trien/",
+  "slug": "tin-tuc-su-kien__nghien-cuu-va-phat-trien"
+ },
+ {
+  "route": "/tin-tuc/",
+  "slug": "tin-tuc"
+ },
+ {
+  "route": "/tin-tuyen-dung/",
+  "slug": "tin-tuyen-dung"
+ },
+ {
+  "route": "/tinh-ben-vung/",
+  "slug": "tinh-ben-vung"
+ },
+ {
+  "route": "/tinh-bot-san/",
+  "slug": "tinh-bot-san"
+ },
+ {
+  "route": "/tinh-dau-thien-nhien/",
+  "slug": "tinh-dau-thien-nhien"
+ },
+ {
+  "route": "/trai-cay-nhiet-doi-nuoc-ep/",
+  "slug": "trai-cay-nhiet-doi-nuoc-ep"
+ },
+ {
+  "route": "/uncategorized/",
+  "slug": "uncategorized"
+ },
+ {
+  "route": "/ung-dung-da-nganh/",
+  "slug": "ung-dung-da-nganh"
+ },
+ {
+  "route": "/ung-dung-va-doi-moi/",
+  "slug": "ung-dung-va-doi-moi"
+ },
+ {
+  "route": "/vay-ngu-coc-cereal-flake/",
+  "slug": "vay-ngu-coc-cereal-flake"
+ },
+ {
+  "route": "/ve-chung-toi/",
+  "slug": "ve-chung-toi"
+ },
+ {
+  "route": "/vitamins-and-minerals/",
+  "slug": "vitamins-and-minerals"
+ },
+ {
+  "route": "/vitamins-minerals/",
+  "slug": "vitamins-minerals"
+ },
+ {
+  "route": "/vitamins-minerals/page/2/",
+  "slug": "vitamins-minerals__page__2"
+ }
 ]

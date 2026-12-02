@@ -1,6 +1,6 @@
 <!-- BEGIN:nextjs-agent-rules -->
 
-# This is NOT the Next.js you know
+## This is NOT the Next.js you know
 
 This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
 
@@ -68,3 +68,8 @@ scripts/            # Asset download scripts
 ## Agent Workflow
 - Edit `.agents/skills/clone-website/` for cloning-workflow changes. It is the canonical skill used by Codex, Cursor, and OpenCode.
 - Keep `.claude/commands/clone-website.md` as a thin Claude Code bridge to the canonical skill; do not duplicate the workflow there.
+
+## JS + CSS Libraries: CDN only (bắt buộc)
+- jQuery và mọi thư viện JS/CSS có bản CDN (kể cả CSS của Swiper, AOS, Font Awesome, boxicons, Plyr, tocbot, select2…) (Swiper, GSAP, AOS, Bootstrap, Slick, Owl, Magnific Popup, elevatezoom, jQuery UI, …) PHẢI load từ CDN (cdnjs.cloudflare.com / cdn.jsdelivr.net / unpkg.com / code.jquery.com) với version cố định.
+- Tuyệt đối KHÔNG tải/lưu file thư viện vào `public/` hay repo. Chỉ lưu local các script riêng của site không có trên CDN.
+- Icon: bắt buộc dùng Font Awesome 6 từ CDN (`https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css`), dạng `<i class="fa-solid fa-…">`. Không dùng SVG inline, file icon hay icon font local; icon custom thì thay bằng icon FA gần giống nhất. Logo và hình minh hoạ không tính là icon.
